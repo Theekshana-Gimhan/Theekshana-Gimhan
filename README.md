@@ -33,4 +33,5 @@ I also own the engineering standards, onboarding and delivery process the team w
 
 ### Contact
 
+- Portfolio: [theekshana-gimhan.github.io/my-portfolio](https://theekshana-gimhan.github.io/my-portfolio/)
 - LinkedIn: [theekshana-gimhan](https://www.linkedin.com/in/theekshana-gimhan-a74aa62b8/)
