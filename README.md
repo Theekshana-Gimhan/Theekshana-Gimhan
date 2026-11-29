@@ -26,7 +26,7 @@ I also own the engineering standards, onboarding and delivery process the team w
 
 | Project | What it is |
 |---|---|
-| [NexusHR](https://github.com/Theekshana-Gimhan/HR-Analytics-Framework) | Final-year research: cost-effective predictive HR analytics for Sri Lankan SMEs |
+| NexusHR (private) | Final-year research: cost-effective predictive HR analytics for Sri Lankan SMEs |
 | [Cloud Campus](https://github.com/Theekshana-Gimhan/cloud-campus) | Cloud-native e-learning platform on AWS: custom VPC, serverless microservices, least-privilege IAM |
 | [Nexus](https://github.com/Theekshana-Gimhan/nexus) | Modular, API-first ERP for Sri Lankan SMBs |
 | [DTF background remover](https://github.com/Theekshana-Gimhan/DFT) | Gemini and Remove.bg tool for direct-to-film print preparation |
